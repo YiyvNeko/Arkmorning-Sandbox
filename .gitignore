@@ -1,0 +1,67 @@
+# ---- 系统 / 编辑器 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+.idea/
+*.swp
+
+# ---- 编译产物 / 构建目录 ----
+build/
+dist/
+out/
+bin/
+obj/
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.log
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ---- Node.js ----
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.next/
+.nuxt/
+
+# ---- C / C++ (CMake) ----
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.make
+
+# ---- 环境变量 / 密钥（绝对不要提交）----
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets.json
+
+# ---- 大文件 / 临时文件 ----
+*.zip
+*.7z
+*.rar
+*.mp4
+*.iso
+tmp/
+temp/
